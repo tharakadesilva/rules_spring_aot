@@ -30,8 +30,8 @@ def rules_spring_aot_dependencies():
 
     http_archive(
         name = "rules_java",
-        sha256 = "47632cc506c858011853073449801d648e10483d4b50e080ec2549a4b2398960",
+        sha256 = "56715b8d2f95edb4299d6821bf9059e4a2796733ce8d4e6e8c40c704bd5437e2",
         urls = [
-            "https://github.com/bazelbuild/rules_java/releases/download/8.15.2/rules_java-8.15.2.tar.gz",
+            "https://github.com/bazelbuild/rules_java/releases/download/10.0.0/rules_java-10.0.0.tar.gz",
         ],
     )
